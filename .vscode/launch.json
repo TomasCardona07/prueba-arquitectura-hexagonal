@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ArquitecturaApplication<com.practicahexagonal-arquitectura>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.practicahexagonal.arquitectura.ArquitecturaApplication",
+            "projectName": "com.practicahexagonal-arquitectura",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
